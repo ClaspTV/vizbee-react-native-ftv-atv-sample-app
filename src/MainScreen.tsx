@@ -8,7 +8,7 @@ const videos = [
     imageURL:
       'https://s3.amazonaws.com/vizbee/images/demoapp/elephants_dream.jpg',
     videoURL:
-      'https://commondatastorage.googleapis.com/gtv-videos-bucket/CastVideos/hls/ElephantsDream.m3u8',
+      'https://d2zihajmogu5jn.cloudfront.net/elephantsdream/hls/ed_hd.m3u8',
     isLive: false,
   },
   {
@@ -17,7 +17,7 @@ const videos = [
     imageURL:
       'https://s3.amazonaws.com/vizbee/images/demoapp/20732e42e9cec9dcf99dc305cb6615e3.jpg',
     videoURL:
-      'https://commondatastorage.googleapis.com/gtv-videos-bucket/CastVideos/hls/TearsOfSteel.m3u8',
+      'https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8',
     isLive: false,
   },
 ];
